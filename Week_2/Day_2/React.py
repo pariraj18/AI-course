@@ -26,6 +26,7 @@ def get_product_price(product):
         return 500
     else:
         return 0
+
     
 def calculator(expression):
     try:
